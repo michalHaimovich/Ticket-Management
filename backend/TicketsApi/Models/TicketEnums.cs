@@ -1,4 +1,4 @@
-namespace TicketApi.Models;
+namespace TicketsApi.Models;
 
-public enum TicketUrgency {High, Medium, Low}
-public enum TicketStatus { Opened, TakingCare, Closed}
+public enum TicketUrgency { Low, Medium , High}
+public enum TicketStatus { Open, InProgress, Closed}

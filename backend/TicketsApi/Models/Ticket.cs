@@ -1,11 +1,11 @@
-namespace TicketApi.Models;
+namespace TicketsApi.Models;
 
 public class Ticket
 {
-    public int Id;
-    public string Title;
-    public string Discription;
-    public TicketUrgency Urgency;
-    public TicketStatus Status;
-    public DateTime CreatedAt;
+    public int Id {get; set;}
+    public string Title {get; set;} = string.Empty;
+    public string Description {get; set;} = string.Empty;
+    public TicketUrgency Urgency {get; set;}
+    public TicketStatus Status {get; set;}
+    public DateTime CreatedAt {get; set;}
 }
