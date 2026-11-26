@@ -4,7 +4,7 @@ using TicketsApi.Models;
 
 namespace TicketsApi.Repositories;
 
-interface ITicketRepository
+public interface ITicketRepository
 {
     public Task<Ticket> AddTicketAsync(Ticket ticket);
 
